@@ -1,0 +1,49 @@
+{
+  "engine": "PB7_AUTO_NARRATION_ENGINE",
+  "interval_ms": 3000,
+  "loop_or_replay": true,
+  "scenes": [
+    {
+      "id": 1,
+      "title": "Di Tempat Tenis: Ada Barang Warna-Warni",
+      "desc": "Kamu berada di salah satu tempat tenis dan melihat ada barang yang kelihatan warna-warni.",
+      "quote": "\"Kok di tempat tenis ada barang yang kelihatan warna-warni ya?\"",
+      "icon": "🎾🌈"
+    },
+    {
+      "id": 2,
+      "title": "Senter HP Menyala: Ternyata Balon, Konstruksi & Banyak Paku",
+      "desc": "Kamu bawa HP lalu menyenterinya—ternyata itu balon! Di dekatnya ada konstruksi dan banyak banget paku.",
+      "quote": "\"Coba senterin pakai HP... oh ternyata balon! Hati-hati, ada konstruksi dan banyak banget paku.\"",
+      "icon": "🔦🎈📌"
+    },
+    {
+      "id": 3,
+      "title": "Teguran & Alasan Bohong (Poin 1 vs 0)",
+      "desc": "Kamu menegur: \"Eh, mau diapain? Mau meletusin?\" Lalu dijawab: \"Jangan itu punya adik aku.\" Padahal bohong! Skor sekarang 1 lawan 0.",
+      "quote": "\"Eh, mau diapain? Mau meletusin?\" — \"Jangan itu punya adik aku.\" (Padahal bohong! Poin 1 - 0)",
+      "icon": "🗣️1️⃣:0️⃣"
+    },
+    {
+      "id": 4,
+      "title": "Meletusin Balon Ilegal Kena Omel di Penjara & Balon Diselamatkan",
+      "desc": "Yang meletusin balon ilegal tersebut langsung kena omel di penjara, sementara balonnya berhasil diselamatkan!",
+      "quote": "\"Yang meletusin balon ilegal kena omel di penjara, dan balonnya aman diselamatkan!\"",
+      "icon": "🚨🛟🎈"
+    },
+    {
+      "id": 5,
+      "title": "Kode Ditemukan & Dimasukkan ke Aplikasi",
+      "desc": "Kamu melihat ada kode, lalu memasukkan kodenya di salah satu aplikasi.",
+      "quote": "\"Ada kodenya nih! Langsung masukin kodenya di aplikasi.\"",
+      "icon": "🔑📱"
+    },
+    {
+      "id": 6,
+      "title": "Status Terpasang & Tamat Situs MAIOS",
+      "desc": "Muncul tulisan: status terpasang. Anda berhasil menamatkan situs MAIOS.",
+      "quote": "\"status terpasang. Anda berhasil menamatkan situs MAIOS.\"",
+      "icon": "✅🏆"
+    }
+  ]
+}

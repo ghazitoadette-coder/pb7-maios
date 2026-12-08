@@ -1,0 +1,12 @@
+{
+  "series": "Version B / PB7",
+  "version": "PB7",
+  "title": "PB7 - Tempat Tenis, Senter HP Balon Warna-Warni, Paku Konstruksi & Tamat MAIOS",
+  "auto_advance_seconds": 3,
+  "allow_replay_anytime": true,
+  "scores": {
+    "kamu": 1,
+    "pelaku_ilegal": 0
+  },
+  "ending_status": "status terpasang. Anda berhasil menamatkan situs MAIOS."
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PB6 - Tempat Les, Selamatkan Sisa Balon & Kode</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div><strong>🎈 PB6 — Tempat Les & Penyelamatan Balon</strong></div>
+      <nav class="nav-links">
+        <a href="index.html" class="active">🎮 Main PB6</a>
+        <a href="Panduan.html">📘 Panduan</a>
+        <a href="Update.html">🆕 Update</a>
+        <button type="button" id="resetBtn" class="btn btn-ghost">🔄 Ulang PB6</button>
+      </nav>
+    </header>
+
+    <section class="hud">
+      <div class="hud-item">
+        <span class="hud-lbl">Sisa Balon</span>
+        <div class="hud-val" id="remVal">8</div>
+      </div>
+      <div class="hud-item">
+        <span class="hud-lbl">Balon Diselamatkan</span>
+        <div class="hud-val green" id="rescuedVal">0</div>
+      </div>
+      <div class="hud-item">
+        <span class="hud-lbl">Status Notifikasi</span>
+        <div class="hud-val gold" id="notifVal" style="font-size:0.95rem;">Menunggu Penyelamatan</div>
+      </div>
+      <div class="hud-item">
+        <span class="hud-lbl">Hadiah Penyelamatan</span>
+        <div class="hud-val" id="rewardVal">Belum</div>
+      </div>
+    </section>
+
+    <main class="layout">
+      <section class="card">
+        <div class="stage angry-zone" id="stage">
+          <div class="soft-orb" id="orbIcon">😠</div>
+          <h2 id="sceneTitle">Ada yang Marah-Marah di Tempat Les</h2>
+          <p id="sceneDesc" style="color:var(--muted);max-width:480px;">
+            Suatu hari di tempat les ada yang lagi marah-marah. Menujulah ke tempat marah-marah tersebut!
+          </p>
+          <div class="dialogue" id="dialogue">"Eh, di sana kok ada yang marah-marah di tempat les?"</div>
+        </div>
+
+        <div class="btn-grid">
+          <button type="button" id="goAngryBtn" class="btn btn-danger">🏃 Menuju Tempat Marah-Marah</button>
+          <button type="button" id="checkSoftBtn" class="btn btn-sky" disabled>🔍 Cek Benda Lembut (Balon)</button>
+          <button type="button" id="enterRoomBtn" class="btn btn-danger" disabled>🚪 Masuk Ruangan (Kena Bully & Bekas Meletus)</button>
+          <button type="button" id="rescueBtn" class="btn btn-ok" disabled>🛟 Selamatin Sisa Balon</button>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h2>🔔 Status Notifikasi & Input Kode PB6</h2>
+        <div class="notif-box" id="notifBox">
+          Status Notifikasi: Belum ada hadiah penyelamatan. Selesaikan penyelamatan sisa balon dulu.
+        </div>
+
+        <div class="reward-banner" id="rewardBox" style="display:none;">
+          <h3 style="color:var(--warn);">Selamat Anda dapat hadiah telah menyelamatkan sisa balon!</h3>
+          <p style="color:var(--muted);font-size:0.88rem;margin-top:6px;">
+            Status notifikasi hadiah telah aktif. Sekarang silakan masukkan kode kamu:
+          </p>
+        </div>
+
+        <label for="codeInput" style="display:block;margin-top:14px;font-weight:700;font-size:0.9rem;">
+          Masukkan Kode:
+        </label>
+        <input type="text" id="codeInput" class="code-field" placeholder="Ketik kode di sini..." disabled />
+        <button type="button" id="submitCodeBtn" class="btn btn-gold" style="width:100%;" disabled>
+          ✅ Kirim Kode
+        </button>
+        <p id="codeResult" style="margin-top:10px;font-size:0.88rem;color:#fde68a;"></p>
+      </aside>
+    </main>
+  </div>
+
+  <script src="js/pb6_game.js"></script>
+</body>
+</html>
